@@ -99,5 +99,10 @@ style E fill:#dc2626,stroke:#f87171,stroke-width:2px,color:#ffffff
 style F fill:#0d9488,stroke:#2dd4bf,stroke-width:2px,color:#ffffff
 style G fill:#4f46e5,stroke:#818cf8,stroke-width:2px,color:#ffffff
 ```
+---
+
+## 4. Laboratory Report
+
+Summary of challenges encountered, solutions, and lessons learned during the laboratory exercises:
 
 📄 **Full Laboratory Report:** [Read Lab_report.md](./Lab_report.md)
