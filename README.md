@@ -26,6 +26,14 @@ M --- C
 L --- A
 L --- B
 L --- D
+
+style M fill:#2563eb,stroke:#60a5fa,stroke-width:2px,color:#ffffff
+style L fill:#7c3aed,stroke:#a78bfa,stroke-width:2px,color:#ffffff
+style LMS fill:#1e293b,stroke:#38bdf8,stroke-width:2px,color:#38bdf8
+style A fill:#059669,stroke:#34d399,stroke-width:2px,color:#ffffff
+style B fill:#059669,stroke:#34d399,stroke-width:2px,color:#ffffff
+style C fill:#059669,stroke:#34d399,stroke-width:2px,color:#ffffff
+style D fill:#d97706,stroke:#fbbf24,stroke-width:2px,color:#ffffff
 ```
 
 ---
@@ -35,6 +43,7 @@ L --- D
 This diagram represents the structure of a To-Do List application and the relationship between users and tasks.
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#1e3a8a', 'primaryTextColor': '#ffffff', 'primaryBorderColor': '#60a5fa', 'lineColor': '#94a3b8', 'secondaryColor': '#064e3b', 'tertiaryColor': '#1e293b'}}}%%
 classDiagram
 class User {
   +int userId
@@ -81,4 +90,13 @@ D -- No --> E
 E --> B
 D -- Yes --> F
 F --> G
+
+style A fill:#059669,stroke:#34d399,stroke-width:2px,color:#ffffff
+style B fill:#2563eb,stroke:#60a5fa,stroke-width:2px,color:#ffffff
+style C fill:#2563eb,stroke:#60a5fa,stroke-width:2px,color:#ffffff
+style D fill:#d97706,stroke:#fbbf24,stroke-width:2px,color:#ffffff
+style E fill:#dc2626,stroke:#f87171,stroke-width:2px,color:#ffffff
+style F fill:#0d9488,stroke:#2dd4bf,stroke-width:2px,color:#ffffff
+style G fill:#4f46e5,stroke:#818cf8,stroke-width:2px,color:#ffffff
 ```
+
