@@ -22,3 +22,27 @@ M --- C
 L --- A
 L --- B
 L --- D
+## 2. CLASS DIAGRAM
+
+```mermaid
+classDiagram
+class User {
+  +int userId
+  +string name
+  +string email
+  +login()
+  +createTask()
+}
+
+class Task {
+  +int taskId
+  +string title
+  +string description
+  +string dueDate
+  +string status
+  +updateTask()
+  +deleteTask()
+  +markCompleted()
+}
+
+User "1" --> "*" Task : manages
