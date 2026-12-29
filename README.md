@@ -100,3 +100,4 @@ style F fill:#0d9488,stroke:#2dd4bf,stroke-width:2px,color:#ffffff
 style G fill:#4f46e5,stroke:#818cf8,stroke-width:2px,color:#ffffff
 ```
 
+📄 **Full Laboratory Report:** [Read Lab_report.md](./Lab_report.md)
